@@ -1,0 +1,285 @@
+/* Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  color: #333;
+  line-height: 1.6;
+  background-color: #f9f9f9;
+}
+
+.container {
+  width: 90%;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 2rem 0;
+}
+
+/* Hero Section */
+.hero {
+  background-image: linear-gradient(rgba(225, 192, 203, 0.1), rgba(225, 192, 203, 0.1)), url('bg.jpg');
+  background-size: cover;
+  background-position: 50% 42%;
+  color: black;
+  text-align: center;
+  padding: 5rem 2rem;
+}
+
+.hero h1 {
+  font-size: 1.2rem;
+  color: #fff;
+  text-align: center;
+  animation: neon-glow 1s ease-in-out infinite alternate;
+}
+
+@keyframes neon-glow {
+  from {
+    text-shadow:
+      0 0 10px #fff, /* Inner white glow */
+      0 0 20px #fff,
+      0 0 30px #ff10f0, /* Neon pink */
+      0 0 40px #ff10f0,
+      0 0 50px #ff10f0,
+      0 0 60px #ff10f0,
+      0 0 70px #ff10f0;
+  }
+  to {
+    text-shadow:
+      0 0 20px #fff, /* Inner white glow */
+      0 0 30px #ff4da6, /* Hot pink */
+      0 0 40px #ff4da6,
+      0 0 50px #ff4da6,
+      0 0 60px #ff4da6,
+      0 0 70px #ff4da6,
+      0 0 80px #ff4da6;
+  }
+}
+
+.hero h2 {
+  font-size: 1rem;
+  color: #040200;
+}
+
+.subtitle {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+  color: #ccc;
+}
+
+.btn {
+  background: #ffa5d6;
+  color: black;
+  padding: 0.8rem 1.5rem;
+  border: none;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s ease;
+  box-shadow: 0 0 10px rgba(0,0,0,0.6);
+  transition: transform .2s;
+}
+
+.btn2 {
+  background: #ffa5d6;
+  color: black;
+  padding: 0.8rem 1.5rem;
+  border: none;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s ease;
+  box-shadow: 0 0 10px rgba(0,0,0,0.6);
+  transition: transform .2s;
+}
+
+.btn:hover {
+  background: hotpink;
+  transform: scale(1.5);
+}
+
+/* About Section */
+.about {
+  background: #fff;
+  text-align: center;
+  padding: 4rem 2rem;
+}
+
+.about h2 {
+  font-size: 1rem;
+  margin-bottom: 1rem;
+}
+
+/* Benifits Section */
+.benifits {
+  background: #ffcbe1;
+  padding: 4rem 2rem;
+}
+
+.benifits h2 {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 2rem;
+}
+
+.benifits-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  justify-content: center;
+}
+
+.benifits-card {
+  background: #fbe8ed;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 0 14px rgba(0,0,0,0.6);
+  flex: 1 1 250px;
+  max-width: 300px;
+  text-align: center;
+  transition: transform .2s
+}
+
+.benifits-card:hover {
+  transform: scale(1.01);
+}
+
+/* US Section */
+.us {
+  background: #ffd6ee;
+  padding: 4rem 2rem;
+}
+
+.us h2 {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 2rem;
+}
+
+.us-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  justify-content: center;
+}
+
+.us-card {
+  background: #fbe8ed;
+  padding: 1rem;
+  padding-bottom: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.05);
+  flex: 1 1 250px;
+  max-width: 300px;
+  text-align: center;
+  box-shadow: 0 0 14px rgba(0,0,0,0.6);
+  transition: transform .2s
+}
+
+.us-card:hover {
+  transform: scale(1.01);
+}
+
+
+
+.us-card h3 {
+  align-items: center;
+}
+
+
+/* Footer */
+.hero2 {
+  background-image: linear-gradient(rgba(225, 192, 203, 0.1), rgba(225, 192, 203, 0.1)), url('bg2.jpg');
+  background-size: cover;
+  background-position: 20% 50%;
+  color: black;
+  text-align: center;
+  padding: 5rem 2rem;
+}
+
+.hero2 h1 {
+  font-size: 1.2rem;
+  color: #fff;
+  text-align: center;
+  animation: neon-glow 1s ease-in-out infinite alternate;
+  padding-bottom: 30px;
+}
+
+@keyframes neon-glow {
+  from {
+    text-shadow:
+      0 0 10px #fff, /* Inner white glow */
+      0 0 20px #fff,
+      0 0 30px #ff10f0, /* Neon pink */
+      0 0 40px #ff10f0,
+      0 0 50px #ff10f0,
+      0 0 60px #ff10f0,
+      0 0 70px #ff10f0;
+  }
+  to {
+    text-shadow:
+      0 0 20px #fff, /* Inner white glow */
+      0 0 30px #ff4da6, /* Hot pink */
+      0 0 40px #ff4da6,
+      0 0 50px #ff4da6,
+      0 0 60px #ff4da6,
+      0 0 70px #ff4da6,
+      0 0 80px #ff4da6;
+  }
+}
+
+.yes {
+  background: green;
+  color: white;
+  padding: 0.8rem 1.5rem;
+  border: none;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s ease;
+  box-shadow: 0 0 10px rgba(0,0,0,0.6);
+  transition: transform .2s;
+}
+
+.no {
+  background: red;
+  color: white;
+  padding: 0.8rem 1.5rem;
+  border: none;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s ease;
+  box-shadow: 0 0 10px rgba(0,0,0,0.6);
+  transition: transform .2s
+}
+
+.yes:hover {
+  background: hotpink;
+  color: green;
+  transform: scale(2);
+}
+
+.no:hover {
+  background: black;
+  color: red;
+  transform: scale(2);
+}
+
+
+
+
+.img {
+  width: 100%;
+  height: 95%;
+  object-fit: cover:;
+  object-position: center;
+
+}
